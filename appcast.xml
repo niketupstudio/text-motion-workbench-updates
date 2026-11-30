@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>文字动效工作台</title>
+    <link>https://niketupstudio.github.io/text-motion-workbench-updates/appcast.xml</link>
+    <description>文字动效工作台应用内更新</description>
+    <language>zh-CN</language>
+    <sparkle:bundleIdentifier>local.dsh.motion.lite</sparkle:bundleIdentifier>
+    <item>
+      <title>文字动效工作台 V1.9</title>
+      <pubDate>Mon, 30 Nov 2026 06:53:56 GMT</pubDate>
+      <sparkle:version>2.3.10</sparkle:version>
+      <sparkle:shortVersionString>1.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text">更新提示采用 Vibe Context Hub 的角色，显示新版版本号和更新内容。
+工作台打开时约每 10 分钟检查一次。更新地址设置一次即可，发布新版本后沿用同一个地址。
+可以开启后台自动下载，准备好的更新会在退出时安装。也可以查看说明后选择立即安装。</description>
+      <enclosure url="https://niketupstudio.github.io/text-motion-workbench-updates/dsh-motion-1.9-2.3.10.zip" type="application/octet-stream" length="13490477" sparkle:edSignature="n/57RGb3DCPOD+QLNGmsbw+u30h3SImbGIDIqa1s/SOWEKNosriq11atxtzNCbalVQQcyPBCy/NKRFy93PdGBQ=="></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: z5IrEH8Xlo0XDmXXTpq4lzpAL5JKbgPiCj6UFzhHtIBL9zz91tJzR0NA0iHYNK+k7JQeIt5mcWYa9SIliG30Bg==
+length: 1713
+-->
