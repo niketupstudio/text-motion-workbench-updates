@@ -8,18 +8,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <language>zh-CN</language>
     <sparkle:bundleIdentifier>local.dsh.motion.lite</sparkle:bundleIdentifier>
     <item>
-      <title>文字动效工作台 V1.10</title>
-      <pubDate>Mon, 30 Nov 2026 06:54:43 GMT</pubDate>
-      <sparkle:version>2.3.11</sparkle:version>
-      <sparkle:shortVersionString>1.10</sparkle:shortVersionString>
+      <title>文字动效工作台 V1.11</title>
+      <pubDate>Mon, 30 Nov 2026 07:07:56 GMT</pubDate>
+      <sparkle:version>2.3.12</sparkle:version>
+      <sparkle:shortVersionString>1.11</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">正式更新通道测试版。
-安装包已内置正式 HTTPS 更新地址。打开工作台时会检查新版，运行中约每 10 分钟再检查一次。
-看到这份说明，表示工作台已经从正式地址收到了新版。可以在安装前查看更新内容，安装后继续编辑原草稿。</description>
-      <enclosure url="https://niketupstudio.github.io/text-motion-workbench-updates/dsh-motion-1.10-2.3.11.zip" type="application/octet-stream" length="13490446" sparkle:edSignature="cQrNRuNcU4EruCKr7X1XolWbS1zCT1Y8HJFA6keY0ISpJsChE+oP4/LplNTSrwr4X5nFG1qOSzumo5xvu1ciDQ=="></enclosure>
+      <description sparkle:format="plain-text">DSH 动效工作台接入 Kenshi Hub NAS 的「APP」栏目。
+安装这版后，看到新版即可在 Hub 里发起更新。工作台和 Hub 使用同一个正式更新源。
+更新会等透明 MOV 导出完成，并保存当前草稿。更新重启后可以继续编辑。</description>
+      <enclosure url="https://niketupstudio.github.io/text-motion-workbench-updates/dsh-motion-1.11-2.3.12.zip" type="application/octet-stream" length="13543725" sparkle:edSignature="ym18wUFduf/JhaaLSSsHYEAIVWxQ/gNEExYve9pOYIE5cA5Sqj8PcokWTZFgE0opRmu/lHyggDuALp4jSk5vAQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 8e6Xf6TZTJVJkfVnxLSnxj5rRWAHkV6HxNWtiiS6HQm37R4L9hi8wJ8X4JIVWShnyD9S9LPfMOEVNxNfNyhgAw==
-length: 1687
+edSignature: 199plM/dwJk/kbj/tnzasFdGAURRTBpsXPX8YjsH382FUX+D0sxc9sBakdVgkM3cAkzm8Cm0Iv6kipAQmfgbBQ==
+length: 1657
 -->
