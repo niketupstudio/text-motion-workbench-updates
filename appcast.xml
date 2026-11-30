@@ -8,16 +8,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <language>zh-CN</language>
     <sparkle:bundleIdentifier>local.dsh.motion.lite</sparkle:bundleIdentifier>
     <item>
-      <title>文字动效工作台 V1.13</title>
-      <pubDate>Mon, 30 Nov 2026 08:33:58 GMT</pubDate>
-      <sparkle:version>2.3.17</sparkle:version>
-      <sparkle:shortVersionString>1.13</sparkle:shortVersionString>
+      <title>文字动效工作台 V1.14</title>
+      <pubDate>Mon, 30 Nov 2026 09:12:20 GMT</pubDate>
+      <sparkle:version>2.3.18</sparkle:version>
+      <sparkle:shortVersionString>1.14</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">我来测测你的</description>
-      <enclosure url="https://niketupstudio.github.io/text-motion-workbench-updates/dsh-motion-1.13-2.3.17.zip" type="application/octet-stream" length="18871107" sparkle:edSignature="ENiE6zUDao6JbKTgHykatyl/repjGy2/VUkFM9a6nWztuZf4WAAQexP6wVFAZHewzAcSvQJ9a4tvtyqnngunBA=="></enclosure>
+      <description sparkle:format="plain-text">「思考气泡」改用 P1.psd 的两层底图、深蓝平板前框和持续浮动的青色后板。角色水平从左侧进场。
+可分别调整角色、平板和框内素材。图像或视频按原比例填满平板开口，保留细边。
+可以导入 A、B 两份素材并选择让它们随底图交替，保存工程时会保留素材和排版。</description>
+      <enclosure url="https://niketupstudio.github.io/text-motion-workbench-updates/dsh-motion-1.14-2.3.18.zip" type="application/octet-stream" length="20984938" sparkle:edSignature="lIOB7w8xhPpZA3SUoZXSeN8TKLFmQVpcBZ4wn2xhskXl270dJ/kxyrstdpCTUxJYRJ6ysbMHPpfAXkxYSUeMDw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: jkY8hr1NTtwM7wZVYNHeIxbUyrKdx4PLxWAG4k1rTq24w7KOnU6ry0wrSm7sRq/E+FRxk0oAafoDuf7qUOypAw==
-length: 1401
+edSignature: 9wPydta9gfXWEPx9isKl9J/DhTH7JWpAKRiimL1sU12E9DuobP9AWkR4X84XOXxZU+WgwbIb+geFhe7EfJuyAQ==
+length: 1736
 -->
