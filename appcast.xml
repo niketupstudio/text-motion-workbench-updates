@@ -8,17 +8,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <language>zh-CN</language>
     <sparkle:bundleIdentifier>local.dsh.motion.lite</sparkle:bundleIdentifier>
     <item>
-      <title>文字动效工作台 V1.12</title>
-      <pubDate>Mon, 30 Nov 2026 07:25:00 GMT</pubDate>
-      <sparkle:version>2.3.14</sparkle:version>
-      <sparkle:shortVersionString>1.12</sparkle:shortVersionString>
+      <title>文字动效工作台 V1.13</title>
+      <pubDate>Mon, 30 Nov 2026 08:33:58 GMT</pubDate>
+      <sparkle:version>2.3.17</sparkle:version>
+      <sparkle:shortVersionString>1.13</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">工作台页眉和 Mac 的 Dock 换上更大的透明底角色图标。
-Kenshi Hub 可读取新版工作台的图标。更新后的 Hub 在工作台未安装时也会显示相同角色。</description>
-      <enclosure url="https://niketupstudio.github.io/text-motion-workbench-updates/dsh-motion-1.12-2.3.14.zip" type="application/octet-stream" length="14141479" sparkle:edSignature="NnOc+1MOE41KEI6ugOai0Zc+Tvlg12S4BYOwbfNOVurT27j8IIj/hqF4VTceidC2NshZXFq0lJmlC4oSpk31DA=="></enclosure>
+      <description sparkle:format="plain-text">我来测测你的</description>
+      <enclosure url="https://niketupstudio.github.io/text-motion-workbench-updates/dsh-motion-1.13-2.3.17.zip" type="application/octet-stream" length="18871107" sparkle:edSignature="ENiE6zUDao6JbKTgHykatyl/repjGy2/VUkFM9a6nWztuZf4WAAQexP6wVFAZHewzAcSvQJ9a4tvtyqnngunBA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: fgxSnfPHCG4VNU+YfL54kpQgpfNcPTphl1BFzOpfVBOxkHnc2Dqs084Nic1Hr50HVbXJyE4IyZnGvCg3w0GzBg==
-length: 1570
+edSignature: jkY8hr1NTtwM7wZVYNHeIxbUyrKdx4PLxWAG4k1rTq24w7KOnU6ry0wrSm7sRq/E+FRxk0oAafoDuf7qUOypAw==
+length: 1401
 -->
